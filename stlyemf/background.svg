@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" data-app="Xyris">
+    <defs>
+    </defs>
+    <rect fill="rgb(0, 0, 0)" stroke="#000000" stroke-width="0" x="-42.2867" y="-40.6283" width="614.815" height="584.136" transform="">
+    </rect>
+    <ellipse fill="rgb(255, 255, 255)" stroke="#000000" stroke-width="0" cx="130.868" cy="105.027" rx="89.5049" ry="53.4897" transform="">
+        <animate attributeName="rx" keyTimes="0; 0.4827806232457884; 1" values="55.8343; 63.9992; 49.8335" begin="-0.03200996948242188" dur="4.032019664306642" fill="freeze" calcMode="spline" keySplines="0.42 0 1 1;0.42 0 1 1">
+        </animate>
+        <animate attributeName="ry" keyTimes="0; 0.4826523245468976; 1" values="55.4897; 63.4897; 53.4897" begin="-0.03101006103515618" dur="4.031019755859376" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.42 0 1 1">
+        </animate>
+    </ellipse>
+    <ellipse fill="rgb(0, 0, 0)" stroke="#000000" stroke-width="0" cx="121.173" cy="105.02701" rx="60.8338" ry="62.1962" transform="">
+    </ellipse>
+    <ellipse fill="rgb(255, 255, 255)" stroke="#000000" stroke-width="0" cx="386.908" cy="348.385" rx="37.7144" ry="24.4035" transform="">
+        <animate attributeName="rx" keyTimes="0; 0.48572854559891715; 1" values="31.5316; 43.0023; 35.8335" begin="3.4079898779296873" dur="4.0240193286132815" fill="freeze" calcMode="spline" keySplines="0 0 0.58 1;0.42 0 1 1">
+        </animate>
+        <animate attributeName="ry" keyTimes="0; 0.48572854559891715; 1" values="30.2769; 37.7724; 30.272" begin="3.4079898779296873" dur="4.0240193286132815" fill="freeze" calcMode="spline" keySplines="0 0 0.58 1;0.42 0 1 1">
+        </animate>
+    </ellipse>
+    <ellipse fill="rgb(0, 0, 0)" stroke="#000000" stroke-width="0" cx="391.054" cy="348.525" rx="41.8601" ry="37.5302" transform="">
+    </ellipse>
+    <ellipse fill="rgb(255, 255, 255)" stroke="#000000" stroke-width="0" cx="149.844" cy="345.61" rx="89.5049" ry="45.272" transform="">
+        <animate attributeName="rx" keyTimes="0; 0.4847622720109351; 1" values="110.5869; 117.4312; 110.5869" begin="6.967989877929688" dur="4.200019084472656" fill="freeze" calcMode="spline" keySplines="0 0 0.58 1;0 0 1 1">
+        </animate>
+        <animate attributeName="ry" keyTimes="0; 0.4847622720109351; 1" values="110.2189; 116.1927; 110.2189" begin="6.967989877929688" dur="4.200019084472656" fill="freeze" calcMode="spline" keySplines="0 0 0.58 1;0.42 0 1 1">
+        </animate>
+    </ellipse>
+    <ellipse fill="rgb(0, 0, 0)" stroke="#000000" stroke-width="0" cx="147.926" cy="345.61" rx="115.965" ry="114.126" transform="">
+    </ellipse>
+</svg>

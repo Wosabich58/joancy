@@ -1,0 +1,255 @@
+@font-face {
+  font-family: 'duality';
+  src: url(./fonts/Duality\(RUS\ BY\ LYAJKA\).otf);
+}
+@font-face {
+  font-family: 'softnshi';
+  src: url(./fonts/aristotelicasmallcaps-bold.ttf);
+}
+@font-face {
+  font-family: 'compacta';
+  src: url(./fonts/Compacta-BT-Roman.ttf);
+}
+@font-face {
+  font-family: 'soft';
+  src: url(./fonts/Library\ 3\ am\ soft.otf);
+}
+@font-face {
+  font-family: 'SHUE';
+  src: url(./fonts/Schizoid\ Trout.ttf);
+}
+body, html {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+@keyframes textnsh {
+  12%   {background-color: rgba(187, 0, 255, 0.188);}
+  24%  {background-color: rgba(123, 15, 255, 0.126);}
+  36%  {background-color: rgba(99, 0, 174, 0.199);}
+  48% {background-color: rgba(98, 0, 255, 0.134);}
+  60% {background-color: rgba(21, 0, 138, 0.116);}
+  72% {background-color: rgba(4, 0, 255, 0.177);}
+  84% {background-color: rgba(0, 85, 255, 0.181);}
+  100% {background-color: rgba(0, 140, 255, 0.137);}
+}
+body {
+object-fit:fill;
+overflow: auto;
+overflow-x: hidden;
+height: auto;
+overflow-y: hidden;
+}
+.bgvideo {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bgcont {
+  width: 100%;
+  height: 100%;
+  display: block;   /* убирает лишний отступ снизу у inline-svg */
+}
+.logo {
+  top: 0;
+  bottom: 20px;
+  width: 90px;
+  height: 90px;
+  padding:0%;
+  transition-duration: 0.32s;
+  background: none;
+  border: none;
+  display: inline-flex; 
+  align-items: center;
+  justify-content: center;
+  z-index: 122;
+  position: sticky;
+  align-self: flex-start;
+  overflow: hidden;
+}
+.logoimg{
+  top: 0%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit:fill;
+  transition-duration: 0.32s;
+  z-index: 111;
+}
+.logo:hover {
+  size: 250px 250px;
+  padding: 10px;
+  background-color: #32188e52;
+  border-radius: 50% 12px;
+}
+.logoimg:hover  { 
+  size: 250px;
+  max-width: 160%;
+  max-height: 160%;
+  object-fit:cover; 
+  transform: rotate(-20deg); 
+}
+.logoimg:active {
+  transform: rotate(-45deg); 
+}
+.logo:active {
+   background-color: #24006c64;
+  border-radius: 100% 12px;
+}
+.nicehead {
+  position: sticky;
+  overflow: visible;
+
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  justify-self: stretch; /* Fixes grid compression */
+  align-self: stretch;
+}
+
+.viewchat {
+  margin-top: -2%;
+  width: 94%;      
+
+  min-height: 650px; 
+  max-height: 700px;      
+  background-color: #402c503e;
+  border-top-left-radius: 2%;
+  border-top-right-radius: 2%;
+  color: rgba(255, 255, 255, 0);           
+  margin-left: 5vw;
+  display: grid;
+  gap: 15px;
+  overflow-y:scroll;
+  font-family: sans-serif;
+  color: red;
+  animation: textnsh infinite 15s;
+}
+
+#inpttxt {
+    margin-top: 0.7%;
+    align-self: center;
+    margin-left: 25%;
+    min-width: 45%;
+    padding: 20px;
+    background-color: rgba(77, 20, 220, 0.245) ;
+    border-radius: 10px;
+    color: white;
+    border-color: rgba(0, 255, 255, 0.241);
+    border-style: double;
+    outline: none;
+    transition-duration: 0.3s;
+}
+#inpttxt:active {
+    border-color: rgb(0, 0, 0);
+    background-color: rgb(0, 0, 0);
+    color: white;
+    outline: double white;
+}
+#inpttxt:hover {
+    background-color: rgba(77, 20, 220, 0.289);
+}
+.custom-file-upload {
+  
+  display: inline-block;
+  margin-top: 1.2%;
+  margin-bottom: -0.75%;
+  padding: 20px 40px;
+  background-color: #007bff61;
+  color: rgba(255, 255, 255, 0.619);
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: sans-serif;
+  font-weight: bold;
+  transition-duration: 0.3s;
+  font-size: 0.7vw;
+}
+.custom-file-upload:hover{
+    background-color: rgba(0, 157, 255, 0.386);
+    color: white;
+}
+.custom-file-upload input[type="file"] {
+  display: none;
+  
+}
+
+
+#snd {
+    background-color: rgba(0, 153, 255, 0.493);
+    margin-top: 25px;
+    margin-left: 5px;
+    padding: 5px;
+    height: 40px;
+    width: 40px;
+    border-radius: 45%;
+    position: absolute;
+    outline: none;
+    border: none;
+    transition-duration: 0.3s;
+}
+
+#snd:hover {
+    background-color: rgba(0, 106, 255, 0.66);
+    width: 50px;
+    height: 50px;
+    
+
+}
+#snd:hover img{
+    max-width: 100%;
+    transform: translateY(-50%)
+}
+
+.btnimg {
+  outline: none;
+  max-width: 70%;
+  height: auto;
+  position: relative;
+  top: 50%;
+  transform: translateY(-60%);
+  margin-left: 3px;
+  transition-duration: 0.4s;
+}
+
+.inputarea{
+    
+}
+
+
+#imgPreview {
+      max-width: 200px;
+      max-height: 80px;
+      display: none; /*скрыта пока не загружена*/
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      transition-duration: 0.2s;
+    }
+  
+#chatmsg {
+  gap: 15px;
+  margin-top: 15px;
+  margin-right: 16%;
+  background-color: rgba(127, 255, 212, 0.636);
+  border-radius: 15px;
+}
+p {
+  font-size: 15px;
+  color: black;
+  margin-left: 15px;
+  margin-right: 5px;
+}
+#usermsg {
+  margin-left: 15%;
+  background-color: white;
+  border-radius: 15px;
+  
+  
+}
+
+
