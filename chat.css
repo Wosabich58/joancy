@@ -117,8 +117,8 @@ overflow-y: hidden;
   margin-top: -2%;
   width: 94%;      
 
-  min-height: 650px; 
-  max-height: 700px;      
+  max-height: calc(90vh - 500px); 
+  min-height: 79vh;      
   background-color: #402c503e;
   border-top-left-radius: 2%;
   border-top-right-radius: 2%;
